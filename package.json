@@ -1,0 +1,37 @@
+{
+  "name": "magpie-agent-remio",
+  "version": "0.1.0",
+  "description": "Remio Desktop & CLI as a Magpie agent: pick Magpie models on the Agents page and sync them into Remio's custom provider configuration.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "remio.agent.js",
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "magpie-agent",
+    "remio",
+    "llm-gateway"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chen0518nan-prog/magpie-agent-remio.git"
+  },
+  "magpie": {
+    "name": "Remio",
+    "agent": "./remio.agent.js",
+    "summary": {
+      "en": "Connect Remio Desktop & CLI to Magpie's gateway: pick a Magpie model on the Agents page, preserve existing custom providers, and restore cleanly on disconnect.",
+      "zh": "把 Remio 桌面端与 CLI 接入 Magpie 的 Agent 页：在 Magpie 中选择模型并自动同步到 Remio 自定义供应商，保留已有供应商，断开时自动还原。"
+    },
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiM1NzY4RkYiLz48cGF0aCBkPSJNMjAgNDZWMTloMTRjNS41IDAgOSAzLjEgOSA3LjggMCAzLjYtMi4xIDYuMi01LjMgNy4xTDQ0IDQ2aC02LjRsLTUuNC0xMC44SDIconY0Ni4waC02ek0yNiAzMC4yaDcuNmMyLjcgMCA0LjMtMS40IDQuMy0zLjYgMC0yLjMtMS42LTMuNS00LjMtMy41SDI2djcuMXoiIGZpbGw9IiNGRkYiLz48L3N2Zz4=",
+    "options": {
+      "remioDataDir": "",
+      "syncCatalog": true
+    }
+  }
+}
